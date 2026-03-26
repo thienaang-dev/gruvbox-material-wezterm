@@ -1,0 +1,37 @@
+[colors]
+foreground = '#654735'
+background = '#f9f5d7'
+
+cursor_fg = '#f9f5d7'
+cursor_bg = '#654735'
+cursor_border = '#654735'
+
+selection_bg = '#654735'
+selection_fg = '#f2e5bc'
+
+ansi = [
+  '#f9f5d7',
+  '#c14a4a',
+  '#6c782e',
+  '#b47109',
+  '#45707a',
+  '#945e80',
+  '#4c7a5d',
+  '#654735',
+]
+brights = [
+  '#32302f',
+  '#c14a4a',
+  '#6c782e',
+  '#b47109',
+  '#45707a',
+  '#945e80',
+  '#4c7a5d',
+  '#654735',
+]
+
+[colors.indexed]
+
+[metadata]
+name = 'Gruvbox Material Light (Hard)'
+origin_url = 'https://github.com/thienaang-dev/gruvbox-material-wezterm'
