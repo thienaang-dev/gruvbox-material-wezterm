@@ -1,0 +1,37 @@
+[colors]
+foreground = '#d4be98'
+background = '#32302f'
+
+cursor_fg = '#32302f'
+cursor_bg = '#d4be98'
+cursor_border = '#d4be98'
+
+selection_bg = '#d4be98'
+selection_fg = '#504945'
+
+ansi = [
+  '#32302f',
+  '#ea6962',
+  '#a9b665',
+  '#d8a657',
+  '#7daea3',
+  '#d3869b',
+  '#89b482',
+  '#d4be98',
+]
+brights = [
+  '#eddeb5',
+  '#ea6962',
+  '#a9b665',
+  '#d8a657',
+  '#7daea3',
+  '#d3869b',
+  '#89b482',
+  '#d4be98',
+]
+
+[colors.indexed]
+
+[metadata]
+name = 'Gruvbox Material Dark (Soft)'
+origin_url = 'https://github.com/thienaang-dev/gruvbox-material-wezterm'
