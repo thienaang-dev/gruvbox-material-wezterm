@@ -19,13 +19,13 @@ for the WezTerm terminal emulator.
    ```lua
    -- use this if you use `wezterm.config_builder()`
    config.color_scheme_dirs = {"~/.config/wezterm/colors"}
-   config.color_scheme = "Everfore Dark (Soft)"
+   config.color_scheme = "Gruvbox Material Dark (Soft)"
 
    -- use this if you don't
    return {
      [... your config]
      color_scheme_dirs = {"~/.config/wezterm/colors"}
-     color_scheme = "Everfore Dark (Soft)"
+     color_scheme = "Gruvbox Material Dark (Soft)"
    }
    ```
 
